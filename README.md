@@ -33,11 +33,11 @@ cd weather-forecast-app
 npm install
 ```
 
-3. Create a `.env` file in the root directory and add your API key:
+3. Copy `.env.sample` to `.env` and add your Visual Crossing API key. Note that the key is bundled into the browser code at build time, so anyone using a deployed copy can read it:
 
 ```
-WEATHER_API_KEY=your_api_key_here
-WEATHER_URL=https://weather.visualcrossing.com/VisualCrossingWebServices/rest/services/timeline
+VC_API_KEY=your_api_key_here
+VC_API_URL=https://weather.visualcrossing.com/VisualCrossingWebServices/rest/services/timeline
 ```
 
 ## Usage
